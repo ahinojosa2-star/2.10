@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+}
+
+#buscador {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.usuario {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.usuario:hover {
+  transform: scale(1.03);
+}
+
+.encontrado {
+  border: 2px solid #00b894;
+  background-color: #eafff5;
+}
+
+strong {
+  color: #2d3436;
+}

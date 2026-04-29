@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>POST Multiplicación</title>
+</head>
+<body>
+
+<h2>Multiplicar</h2>
+
+<button onclick="multiplicar()">Multiplicar 5 x 3</button>
+
+<script>
+function multiplicar() {
+  fetch('http://localhost:3000/multiplicar', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({ a: 5, b: 3 })
+  })
+  .then(res => res.json())
+  .then(data => {
+    alert("Resultado: " + data.resultado);
+  });
+}
+</script>
+
+</body>
+</html>
